@@ -1,7 +1,7 @@
 // DocuProcess service worker: makes the app load offline.
 // Pages: network first (always fresh when online), cached copy when offline.
 // Built assets (/assets/*, hashed names) and icons/fonts: cache first.
-const VERSION = "dp-v1";
+const VERSION = "dp-v2";
 const SHELL = ["/", "/manifest.webmanifest", "/favicon.svg", "/icons/icon-192.png"];
 
 self.addEventListener("install", (event) => {
