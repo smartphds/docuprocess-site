@@ -1,0 +1,41 @@
+# DocuProcess
+
+> Free online PDF tools that run entirely in your web browser. Files are processed on the user's own device and are never uploaded. No account, no signup, no watermark.
+
+## What it does
+- Organize: merge PDF, split PDF, compress PDF, rotate PDF, OCR (scanned PDF to text)
+- Convert: PDF to Word, Word to PDF, image (JPG, PNG, WEBP, TIFF) to PDF, PDF to JPG, PDF to Excel
+- Edit and sign: watermark, add page numbers, redact, annotate, edit text, create fillable forms, remove a PDF password (with the password), sign a PDF
+
+## Key facts
+- Price: free. No account or credit card.
+- Privacy: documents are processed in the browser and never sent to a server.
+- Works in any modern browser on Windows, Mac, Linux, iOS and Android. Can be installed as an app and works offline after the first visit.
+- OCR languages: English, French, German, Spanish, Italian, Portuguese.
+- No watermark is added to output files.
+
+## Tools
+- [Merge PDF](https://docuprocess.ai/tools/merge-pdf/): combine multiple PDFs into one document
+- [Split PDF](https://docuprocess.ai/tools/split-pdf/): separate pages into individual PDF files
+- [Compress PDF](https://docuprocess.ai/tools/compress-pdf/): reduce PDF file size
+- [Rotate PDF](https://docuprocess.ai/tools/rotate-pdf/): rotate pages
+- [OCR — Scanned PDF to Text](https://docuprocess.ai/tools/ocr-pdf/): extract text from scanned or image-based PDFs
+- [PDF to Word](https://docuprocess.ai/tools/pdf-to-word/): convert PDF to editable DOCX
+- [Word to PDF](https://docuprocess.ai/tools/word-to-pdf/): convert DOC or DOCX to PDF
+- [Image to PDF](https://docuprocess.ai/tools/image-to-pdf/): convert JPG, PNG, WEBP or TIFF images to one PDF
+- [PDF to JPG](https://docuprocess.ai/tools/pdf-to-jpg/): convert each page to a JPG image
+- [PDF to Excel](https://docuprocess.ai/tools/pdf-to-excel/): extract tables into an Excel workbook
+- [Watermark PDF](https://docuprocess.ai/tools/watermark-pdf/): stamp a text watermark on every page
+- [Add Page Numbers](https://docuprocess.ai/tools/page-numbers/): number the pages of a PDF
+- [Redact PDF](https://docuprocess.ai/tools/redact-pdf/): permanently cover sensitive text and images
+- [Annotate PDF](https://docuprocess.ai/tools/annotate-pdf/): highlight, draw and add notes
+- [Edit PDF](https://docuprocess.ai/tools/edit-pdf/): add text and white out areas
+- [Create Fillable PDF](https://docuprocess.ai/tools/fillable-pdf/): add interactive form fields
+- [Remove PDF Password](https://docuprocess.ai/tools/password-pdf/): unlock a PDF you have the password for
+- [Sign PDF](https://docuprocess.ai/tools/esign-pdf/): draw or type a signature and place it on a page
+
+## More
+- [About](https://docuprocess.ai/about/)
+- [Privacy Policy](https://docuprocess.ai/privacy/)
+- [Terms of Use](https://docuprocess.ai/terms/)
+- Support: support@accoladesoftwareproducts.com
